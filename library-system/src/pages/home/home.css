@@ -1,0 +1,13 @@
+.home-page {
+    padding: 24px;
+    background: linear-gradient(to right, #a0c4ff, #a9d8f8);
+    min-height: 100vh;
+}
+
+.home-banner {
+    text-align: center;
+    padding: 40px 20px;
+    background: #f0f5ff;
+    border-radius: 12px;
+    margin-bottom: 32px;
+}

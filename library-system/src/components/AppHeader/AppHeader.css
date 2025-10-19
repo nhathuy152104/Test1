@@ -1,0 +1,307 @@
+.AppHeader {
+    height: 70px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 0px 5px 0px 5px;
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.05);
+    box-sizing: border-box;
+    z-index: 500;
+    transition: background-color 350ms ease-in-out;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+    font-family: "Inter", sans-serif;
+}
+
+.header-left {
+    display: flex;
+    flex-shrink: 1;
+    flex-grow: 1;
+    align-items: center;
+    min-width: 0;
+    gap: 10px; 
+}
+
+.heading-logo {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    min-width: 0;
+}
+
+.AppHeader .logo {
+    height: 100%; 
+    width: auto; 
+    max-height: 100px; 
+    padding: 20px 0px;
+}
+
+.library-name {
+    font-size: 17px;
+    color: var(--main-text-color);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.system-name {
+    font-size: 21px;
+    color: var(--main-text-color) !important;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.header-center {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-shrink: 1;
+    min-width: 0;
+}
+
+.header-center-button,
+.header-dropdown-button {
+    color: var(--main-text-color);
+    width: 110px;
+    padding: 6px 0;
+    justify-content: center;
+    font-size: 16px;
+    border-radius: 12px; 
+}
+
+.header-center-button:hover,
+.header-dropdown-button:hover{
+    color: #1e1403 !important;
+    background-color: rgba(255, 255, 255, 0.3) !important; 
+    border-color: transparent !important;
+    box-shadow: none !important;
+    transition: background-color 0.2s;
+}
+
+.header-center-button.active-button,
+.header-dropdown-button.active-button {
+    color: var(--main-text-color-active) !important;
+    background-color: rgba(255, 255, 255, 0.8);
+    font-weight: bold;
+}
+
+.header-center-button.active-button:hover,
+.header-dropdown-button.active-button:hover {
+    background-color: rgba(255, 255, 255, 0.8) !important; 
+    color: var(--main-text-color-active) !important;
+    border-radius: 12px; 
+}
+
+.header-right {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+}
+
+.user-avatar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.user-avatar:hover,
+.custom-dropdown .ant-dropdown-menu-item:hover {
+    background-color: rgba(171, 125, 125, 0.1);
+    cursor: pointer;
+}
+
+.user-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--main-text-color);
+    white-space: nowrap;
+    font-weight: bold;
+}
+
+.AppHeader.light .nav-link,
+.AppHeader.light .anticon,
+.AppHeader.light .ant-menu-item,
+.AppHeader.light .user-name,
+.AppHeader.light .header-center-button,
+.AppHeader.light .header-dropdown-button,
+.AppHeader.light .library-name,
+.AppHeader.light .system-name{
+    color: #222 !important;
+}
+
+.AppHeader.light .header-center-button:hover,
+.AppHeader.light .header-dropdown-button:hover{
+    background-color: rgba(52, 204, 80, 0.1) !important;
+    color: #11c432 !important; 
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.AppHeader.light .ant-menu-item:hover .anticon,
+.AppHeader.light .header-center-button:hover .anticon,
+.AppHeader.light .header-dropdown-button:hover .anticon,
+.AppHeader.light .user-name:hover .anticon {
+    color: #11c432 !important;
+    transition: color 0.2s ease;
+}
+
+.AppHeader.light .header-center-button.active-button,
+.AppHeader.light .header-center-button.active-button .anticon,
+.AppHeader.light .header-dropdown-button.active-button {
+    color: #1677ff !important;
+    background-color: rgba(22, 119, 255, 0.15) !important;
+    border-radius: 12px;
+}
+
+/* 
+@media (prefers-color-scheme: dark){
+    .AppHeader{
+        background-color: var(--dark-main-color);
+    }
+
+    .custom-dropdown .ant-dropdown-menu {
+        background-color: var(--dark-main-color) !important;
+        border-radius: 8px;
+        padding: 4px 0;
+    }
+
+    .custom-dropdown .ant-dropdown-menu-item {
+        background-color: var(--dark-main-color) !important;
+        color: var(--dark-main-text-color) !important;
+        transition: background-color 0.3s ease;
+    }
+
+    .custom-dropdown .ant-dropdown-menu-item:hover {
+        background-color: var(--dark-hover-color) !important;
+    }
+
+    .custom-dropdown .ant-dropdown-menu-item-danger {
+        color: red !important;
+    }
+
+    .custom-dropdown .ant-dropdown-menu-item-danger:hover {
+        background-color: var(--dark-hover-color) !important;
+        color: red !important;
+    }
+
+    .AppHeader .system-name,
+    .AppHeader .library-name,
+    .user-name,
+    .header-center-button {
+        color: var(--dark-main-text-color) 
+    }
+
+    .user-avatar:hover {
+        background-color: var(--dark-hover-color);
+    }
+} */
+
+@media screen and (max-width: 1200px) {
+    .header-center-button:nth-last-of-type(1) {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 1050px) {
+    .header-center-button:nth-last-of-type(2) {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .header-center .header-dropdown-button {
+        display: none !important;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .header-center-button:nth-last-of-type(3) {
+        display: none;
+    }
+}
+
+@media (max-width: 700px) {
+    .header-center {
+        display: none;
+    }
+
+    .header-hamburger {
+        display: inline-flex;
+        cursor: pointer;
+        color: white;
+        font-size: 24px;
+        margin-right: 12px;
+    }
+
+    .ant-drawer-body {
+        padding: 16px !important;
+    }
+
+    .ant-drawer-header{
+        background-color: rgb(39, 135, 231);
+        color: #e0e7ff;
+    }
+
+    .anticon.anticon-close {
+        color: #e0e7ff;
+    }
+
+    .ant-drawer-content-wrapper{
+        width: 220px !important;
+    }
+
+    .ant-drawer-body .ant-btn,
+    .ant-drawer-body .ant-dropdown-trigger {
+        width: 100%;
+        text-align: left !important;
+        display: flex;
+        padding-left: 12px;
+        font-size: 16px;
+        color: #e0e7ff;
+        border-radius: 4px;
+        margin-bottom: 10px;
+        background-color: transparent;
+        border: none;
+        transition: background-color 0.3s ease;
+    }
+
+    .ant-drawer-body .ant-btn .anticon,
+    .ant-drawer-body .ant-dropdown-trigger .anticon {
+        font-size: 18px;      
+        margin-right: 12px;    
+        min-width: 18px;       
+        text-align: left !important;
+    }
+
+    .ant-drawer-body .ant-btn:hover,
+    .ant-drawer-body .ant-btn:focus,
+    .ant-drawer-body .ant-dropdown-trigger:hover {
+        color: var(--main-text-color-hover) !important;
+        background-color: rgba(255, 255, 255, 0.3) !important; 
+        border-radius: 8px;
+    }
+
+    .drawer-menu-button .anticon {
+        min-width: 20px; 
+        text-align: center;
+        font-size: 18px;
+        margin-right: 12px;
+    }
+}
+
+@media (min-width: 701px) {
+    .header-hamburger{
+        display: none !important;
+    }
+}

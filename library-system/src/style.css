@@ -1,0 +1,16 @@
+:root {
+    /*Light*/
+    --main-color: #16a1dc;
+    --second-color: #2e2d2d;
+    --second-background-color: linear-gradient(to right, #3b82f6, #188bd8);
+    --page-background-color: rgb(30, 140, 195);
+    --main-text-color: #DADADA;
+    --main-text-color-hover: #711818;
+    --main-text-color-active: #1677ff;
+
+    /*Dark*/
+    --dark-main-color: #2e2d2d;
+    --dark-second-color: #202020;
+    --dark-main-text-color: #ffffff;
+    --dark-hover-color: rgba(255, 255, 255, 0.1);
+}

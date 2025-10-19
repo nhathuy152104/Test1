@@ -1,0 +1,136 @@
+.app-sidebar {
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: #001529;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+.sidebar-logo {
+    background-color: #001529;
+}
+
+.custom-sidebar-menu {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.custom-sidebar-menu .ant-menu-item {
+    width: 90%;
+    padding-left: 12px; 
+    border-radius: 6px;
+    margin: 6px 10px;
+    transition: all 0.3s ease;
+}
+
+.custom-sidebar-menu .ant-menu-item:hover {
+    background-color: #1677ff !important;
+    color: white !important;
+}
+
+.custom-sidebar-menu .ant-menu-item .anticon {
+    font-size: 17px;
+    margin-right: 4px;
+}
+
+.custom-sidebar-menu .ant-menu-item-selected {
+    background-color: #1890ff !important;
+    color: white !important;
+    font-weight: bold;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.custom-sidebar-menu .ant-menu-item-danger {
+    color: #ff4d4f;
+}
+.custom-sidebar-menu .ant-menu-item-danger:hover {
+    background-color: #ff4d4f;
+    color: white;
+}
+
+.custom-logout-modal .ant-modal-content {
+    background-color: #92ddfd;
+    border-radius: 10px;
+}
+
+.custom-logout-modal .ant-modal-header {
+    background-color: #92ddfd;
+    color: white !important;
+    border-bottom: none;
+}
+
+.custom-logout-modal .ant-modal-title {
+    color: black;
+}
+
+.custom-logout-modal .ant-modal-body {
+    font-size: 15px;
+    color: #333;
+}
+
+.custom-logout-modal .ant-btn {
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.custom-logout-modal .ant-btn-dangerous {
+    background-color: #ff4d4f;
+    border-color: #ff4d4f;
+    color: white;
+    font-weight: 600;
+}
+
+.custom-logout-modal .ant-btn-dangerous:hover {
+    background-color: #d9363e !important;
+    border-color: #d9363e !important;
+    color: white !important;
+}
+
+.custom-logout-modal .ant-btn:not(.ant-btn-dangerous) {
+    background-color: transparent;
+    color: #004a8f !important;
+    border: 1px solid #004a8f;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    color: rgb(0, 0, 0) !important;
+}
+
+.custom-logout-modal .ant-btn:not(.ant-btn-dangerous):hover {
+    background-color: #004a8f !important;
+    color: white !important;
+    border-color: #004a8f;
+}
+
+.app-sidebar.ant-layout-sider-collapsed .ant-menu-title-content{
+    display: none !important;
+    width: 0 !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    justify-content: left !important;
+}
+
+.app-sidebar.ant-layout-sider-collapsed .custom-sidebar-menu .ant-menu-item {
+    width: auto !important;
+    margin: 6px auto !important;
+    padding: 0 !important;
+    border-radius: 6px !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+.app-sidebar.ant-layout-sider-collapsed .custom-sidebar-menu .ant-menu-item > .ant-menu-item-icon {
+    margin: 0 !important;
+    font-size: 20px !important;
+}
+
+.app-sidebar.ant-layout-sider-collapsed .custom-sidebar-menu .ant-menu-item:hover {
+    background-color: #1890ff !important;
+    border-radius: 6px !important;
+    width: 40px !important; /* Giới hạn vùng hover */
+    margin: 6px auto !important;
+    padding: 0 !important;
+}

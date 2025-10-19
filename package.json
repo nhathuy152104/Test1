@@ -1,0 +1,24 @@
+{
+  "name": "project-web-python",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev-backend": "./.venv/bin/python -m uvicorn server.main:app --reload --host 127.0.0.1 --port 8000",
+    "dev-frontend": "npm run dev --prefix library-system -- --host 127.0.0.1",
+    "dev": "concurrently -k -n BACKEND,FRONTEND -c cyan,yellow \"npm run dev-backend\" \"npm run dev-frontend\"",
+    "dev:lan": "concurrently -k -n BACKEND,FRONTEND -c cyan,yellow \"npm --prefix library-system run dev -- --host\"",
+    "build": "npm run build --prefix library-system"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.10"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.2",
+    "axios": "^1.12.2"
+  }
+}

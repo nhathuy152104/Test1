@@ -1,0 +1,79 @@
+.AppFooter {
+    background: var(--second-background-color);
+    padding: 32px 16px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 0 0 16px 16px;
+}
+
+.footer-content {
+    max-width: 1200px; 
+    margin: 0 auto;
+    text-align: center;
+}
+
+.AppFooter .library-title{
+    color: var(--main-text-color) !important;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+}
+
+.AppFooter .footer-divider {
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+.AppFooter .library-info {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 18px;
+    color: var(--main-text-color);
+}
+
+.AppFooter div {
+    font-size: 15px;
+    color: #e4cece;
+}
+
+.AppFooter .ant-divider {
+    border-color: rgba(255, 255, 255, 0.1);
+    margin: 24px 0;
+}
+
+.footer-copyright .ant-typography {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+}
+/* 
+@media (prefers-color-scheme: dark){
+    .AppFooter {
+        background-color: var(--dark-main-color);
+    }
+
+    .AppFooter div,
+    .footer-copyright .ant-typography {
+        color: rgba(255, 255, 255, 0.6);
+    }
+
+    .AppFooter .library-info, 
+    .AppFooter .library-title h5,
+    .AppFooter .footer-divider{
+        color: var(--dark-main-text-color) 
+    }
+} */
+
+@media (max-width: 768px) {
+    .AppFooter {
+        text-align: center;
+    }
+
+    .footer-content {
+        padding: 0 12px;
+    }
+
+    .AppFooter .library-info {
+        margin-top: 16px;
+    }
+}

@@ -1,0 +1,57 @@
+.profile-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.profile-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  background-color: var(--page-background-color);
+}
+
+input:disabled {
+  background-color: #c4c4c4 !important; 
+  color: #494747 !important; 
+  border-color: #ccc !important; 
+  cursor: not-allowed; 
+}
+
+.custom-text-color .ant-descriptions-item-label,
+.custom-text-color .ant-descriptions-item-content,
+.custom-text-color .ant-typography,
+.custom-text-color .ant-form-item-label label,
+.custom-text-color .ant-tabs-tab {
+  color: var(--main-text-color) !important;
+  border-radius: 0 !important;
+}
+
+.custom-text-color .ant-descriptions-item-label{
+  background-color: rgb(13, 90, 129) !important;
+}
+
+
+.ant-descriptions-bordered {
+  border: 1px solid white !important; 
+}
+
+.ant-descriptions-bordered tbody tr:last-child > th,
+.ant-descriptions-bordered tbody tr:last-child > td {
+  border-bottom: none !important;
+}
+
+.ant-descriptions-bordered tbody tr,
+.ant-descriptions-bordered tbody tr th,
+.ant-descriptions-bordered tbody tr td {
+  border-color: white !important;
+  border-bottom: 1px solid white ;
+}
+
+.custom-text-color .ant-tabs-tab-active .ant-tabs-tab-btn,
+.custom-text-color .ant-tabs-tab:hover,
+.custom-text-color .ant-tabs-tab:focus {
+    color: #0d0c4f !important;
+}
+
+.ant-tabs-ink-bar {
+    background-color: #0d0c4f !important; 
+}

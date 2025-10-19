@@ -1,0 +1,11 @@
+.ant-table .ant-table-fixed-right {
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    overflow: hidden;
+    background-color: white; 
+}
+
+.ant-table-wrapper .ant-table {
+    border-radius: 16px;
+    overflow: hidden;
+}
